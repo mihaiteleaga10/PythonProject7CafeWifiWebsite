@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe & Wifi Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        .cafe-card {
+            background: white;
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cafe-info {
+            max-width: 70%;
+        }
+        .cafe-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .cafe-details {
+            font-size: 14px;
+            color: #555;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cafe & Wifi Guide</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#cafes">Cafes</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container" id="cafes">
+        <div class="cafe-card">
+            <div class="cafe-info">
+                <div class="cafe-name">Cafe Aroma</div>
+                <div class="cafe-details">Wifi: Fast | Power Outlets: Available | Location: Downtown</div>
+            </div>
+            <div class="cafe-rating">⭐ 4.5</div>
+        </div>
+
+        <div class="cafe-card">
+            <div class="cafe-info">
+                <div class="cafe-name">Bean & Brew</div>
+                <div class="cafe-details">Wifi: Moderate | Power Outlets: Some | Location: Midtown</div>
+            </div>
+            <div class="cafe-rating">⭐ 4.2</div>
+        </div>
+
+        <div class="cafe-card">
+            <div class="cafe-info">
+                <div class="cafe-name">The Remote Spot</div>
+                <div class="cafe-details">Wifi: Fast | Power Outlets: Many | Location: Uptown</div>
+            </div>
+            <div class="cafe-rating">⭐ 4.8</div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <p>Contact us: info@cafewifi.com | © 2025 Cafe & Wifi Guide</p>
+    </footer>
+</body>
+</html>
